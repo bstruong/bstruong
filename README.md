@@ -13,7 +13,7 @@ Eval harness for self-hosted LLMs that works with OpenAI-compatible endpoints an
 
 ## Currently
 
-Open to mid-level Forward Deployed, Product Engineer, and Applied AI roles in San Francisco (on-site or hybrid).
+Open to Forward Deployed, Product Engineer, and Applied AI roles in San Francisco (on-site or hybrid).
 
 ## Elsewhere
 
