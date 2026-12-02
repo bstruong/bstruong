@@ -6,10 +6,13 @@ Software Engineer, Forward Deployed & Applied AI. San Francisco, 7+ years of exp
 
 I take ambiguous, customer-specific problems, decide what to build, and direct coding agents through plans, designs, and reviews rather than writing every line by hand. I've built integrations and internal tools for merchants and partners.
 
-## Featured project
+## Featured projects
 
 **[Alpha](https://github.com/bstruong/alpha)**
 Eval harness for self-hosted LLMs that works with OpenAI-compatible endpoints and scores models with deterministic, code-based graders. No LLM judges.
+
+**[Sapphire](https://github.com/bstruong/sapphire)**
+Privacy-first personal finance pipeline that turns bank and brokerage PDFs into integer-cents ledgers in a local FastAPI, Postgres, and HTMX app. Test coverage is gated at 90%+ in CI. Local-LLM categorization is in progress.
 
 ## Currently
 
